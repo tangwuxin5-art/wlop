@@ -1,0 +1,45 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**
+!**/src/test/**
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+
+### VS Code ###
+.vscode/
+# 忽略 node_modules 目录（任何层级）
+node_modules/
+
+# 忽略缓存和构建产物
+.cache/
+dist/
+build/
+*.log
+
+# 忽略 IDE 配置（可选）
+.idea/
+.vscode/
+*.swp
+**/node_modules/
